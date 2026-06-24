@@ -5,7 +5,7 @@ const onbording = () => {
   return (
     <View>
       <Text>onbording</Text>
-      
+
     </View>
   )
 }
