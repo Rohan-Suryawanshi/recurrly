@@ -6,7 +6,7 @@ const SignIn = () => {
   return (
     <View>
       <Text>sign-in</Text>
-      <Link href="/(auth)/sign-up" className='mt-4 bg-primary text-white p-4 rounded-2xl'>Go to Signup</Link>
+      <Link href="/(tabs)" className='mt-4 bg-primary text-white p-4 rounded-2xl'>Go to Signup</Link>
     </View>
   )
 }
